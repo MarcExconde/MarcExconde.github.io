@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -12,6 +13,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
   <div class="bg-photo" aria-hidden="true"></div>
@@ -35,7 +37,8 @@
               <div class="icon-box me-3"><i class="fa-regular fa-envelope"></i></div>
               <div>
                 <span class="text-muted d-block extra-small">EMAIL</span>
-                <a href="mailto:mjexconde00@gmail.com" class="text-dark text-decoration-none fw-medium">mjexconde00@gmail.com</a>
+                <a href="mailto:mjexconde00@gmail.com"
+                  class="text-dark text-decoration-none fw-medium">mjexconde00@gmail.com</a>
               </div>
             </div>
             <div class="d-flex align-items-center mb-3">
@@ -64,11 +67,15 @@
 
       <main class="col-xl-7 col-lg-8 col-md-7">
         <div class="content-wrapper p-4 p-md-5">
-          <ul class="nav custom-nav mb-5 d-flex justify-content-md-start justify-content-between"
-            id="portfolioTabs" role="tablist">
+          <ul class="nav custom-nav mb-5 d-flex justify-content-md-start justify-content-between" id="portfolioTabs"
+            role="tablist">
             <li class="nav-item" role="presentation">
               <button class="nav-link active" id="about-tab" data-bs-toggle="tab" data-bs-target="#about" type="button"
                 role="tab">About</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="academics-tab" data-bs-toggle="tab" data-bs-target="#academics" type="button"
+                role="tab">Academics</button>
             </li>
             <li class="nav-item" role="presentation">
               <button class="nav-link" id="projects-tab" data-bs-toggle="tab" data-bs-target="#projects" type="button"
@@ -84,7 +91,11 @@
             <div class="tab-pane fade show active" id="about" role="tabpanel">
               <h2 class="display-6 fw-bold mb-4">About Me</h2>
               <p class="lead-text text-muted mb-5">
-               Hello, I'm Justine Exconde, a passionate Frontend Developer focused on creating modern, responsive, and user-friendly web applications. I enjoy transforming ideas into visually appealing and functional digital experiences by combining creative design principles with clean, efficient code. My goal is to build websites and applications that are not only attractive but also intuitive, accessible, and impactful for users.
+                Hello, I'm Justine Exconde, a passionate Frontend Developer focused on creating modern, responsive, and
+                user-friendly web applications. I enjoy transforming ideas into visually appealing and functional
+                digital experiences by combining creative design principles with clean, efficient code. My goal is to
+                build websites and applications that are not only attractive but also intuitive, accessible, and
+                impactful for users.
               </p>
 
               <h3 class="h5 fw-bold mb-4 tracking-tight">My Expertise</h3>
@@ -95,7 +106,8 @@
                       <i class="fab fa-html5 text-danger display-6 me-3"></i>
                       <h4 class="h6 fw-bold mb-0">Front-end Development</h4>
                     </div>
-                    <p class="small text-muted mb-0">I build responsive websites and web applications with a focus on clean
+                    <p class="small text-muted mb-0">I build responsive websites and web applications with a focus on
+                      clean
                       user interfaces, smooth user experiences, and modern front-end technologies.</p>
                   </div>
                 </div>
@@ -105,21 +117,77 @@
                       <i class="fab fa-css3-alt text-primary display-6 me-3"></i>
                       <h4 class="h6 fw-bold mb-0">UI/UX Design Alignment</h4>
                     </div>
-                    <p class="small text-muted mb-0">Designing website architecture and visual structure that makes digital
+                    <p class="small text-muted mb-0">Designing website architecture and visual structure that makes
+                      digital
                       interaction seamless, aesthetic, and fully accessible.</p>
                   </div>
                 </div>
               </div>
             </div>
 
+            <div class="tab-pane fade" id="academics" role="tabpanel" aria-labelledby="academics-tab">
+              <h2 class="display-6 fw-bold mb-4">Academics</h2>
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="academic-card">
+                    <div class="project-preview p-4 d-flex align-items-center justify-content-center">
+                      <img src="images/academics1.png" alt="Academic record preview" class="img-fluid rounded-3" />
+                    </div>
+                    <div class="p-4">
+                      <h4 class="h6 fw-bold mb-1">BENTO</h4>
+                      <p class="small text-muted mb-3">Bento Layouting</p>
+                      <a href="https://marcexconde.github.io/academic/BENTO"
+                        class="btn btn-outline-dark btn-sm rounded-pill px-3">View on GitHub</a>
+                      <img
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://marcexconde.github.io/academic/BENTO/"
+                        alt="QR Code" class="img-fluid my-2 border rounded p-2 bg-white" width="70" height="80">
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="academic-card">
+                    <div class="project-preview p-4 d-flex align-items-center justify-content-center">
+                      <img src="images/academics2.png" alt="Academic record preview" class="img-fluid rounded-3" />
+                    </div>
+                    <div class="p-4">
+                      <h4 class="h6 fw-bold mb-1">NBA BENTO | JAVA LOOPS</h4>
+                      <p class="small text-muted mb-3">NBA BENTO LAYOUT</p>
+                      <a href="https://marcexconde.github.io/academic/JSON"
+                        class="btn btn-outline-dark btn-sm rounded-pill px-3">View on GitHub</a>
+                      <img
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://marcexconde.github.io/academic/JSON/"
+                        alt="QR Code" class="img-fluid my-2 border rounded p-2 bg-white" width="70" height="80">
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="academic-card">
+                    <div class="project-preview p-4 d-flex align-items-center justify-content-center">
+                      <img src="images/academics3.png" alt="Academic record preview" class="img-fluid rounded-3" />
+                    </div>
+                    <div class="p-4">
+                      <h4 class="h6 fw-bold mb-1">NBA TEAMS | API PROJECT</h4>
+                      <p class="small text-muted mb-3">NBA Teams API Integration</p>
+                      <a href="https://marcexconde.github.io/academic/API"
+                        class="btn btn-outline-dark btn-sm rounded-pill px-3">View on GitHub</a>
+                      <img
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://marcexconde.github.io/academic/API/"
+                        alt="QR Code" class="img-fluid my-2 border rounded p-2 bg-white" width="70" height="80">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+ 
+            
             <div class="tab-pane fade" id="projects" role="tabpanel">
               <h2 class="display-6 fw-bold mb-4">My Projects</h2>
               <div class="row g-4">
                 <div class="col-md-6">
                   <div class="project-card">
                     <div class="project-preview p-4 d-flex align-items-center justify-content-center">
-                      <img src="images/project1.png" alt="Rental House Subdivision preview"
-                        class="img-fluid rounded-3" style="max-height:220px; object-fit:cover;" />
+                      <img src="images/project1.png" alt="Rental House Subdivision preview" class="img-fluid rounded-3"
+                        style="max-height:220px; object-fit:cover;" />
                     </div>
                     <div class="p-4">
                       <h4 class="h6 fw-bold mb-1">Rental-House-Subdivision</h4>
@@ -131,13 +199,13 @@
                 <div class="col-md-6">
                   <div class="project-card">
                     <div class="project-preview p-4 d-flex align-items-center justify-content-center">
-                      <img src="images/project2.png" alt="Logo 3d preview"
-                        class="img-fluid rounded-3" style="max-height:220px; object-fit:cover;" />
+                      <img src="images/project2.png" alt="Logo 3d preview" class="img-fluid rounded-3"
+                        style="max-height:220px; object-fit:cover;" />
                     </div>
                     <div class="p-4">
                       <h4 class="h6 fw-bold mb-1">Logo 3d</h4>
                       <p class="small text-muted mb-3">UI/UX Design & Prototyping</p>
-                      <a href="#" class="btn btn-outline-dark btn-sm rounded-pill px-3">See Project</a>
+                      <a href="#" class="btn btn-outline-dark btn-sm rounded-pill px-3">See Pgrojects</a>
                     </div>
                   </div>
                 </div>
@@ -147,9 +215,11 @@
             <div class="tab-pane fade" id="contacts" role="tabpanel">
               <h2 class="display-6 fw-bold mb-2">Let's Connect</h2>
               <p class="text-muted mb-4">Do you have a project, collaboration, or opportunity in mind?
-                 Feel free to reach out—I'm always open to discussing new ideas and possibilities.</p>
-              <div class="status-badge mb-4 d-inline-flex align-items-center px-3 py-1 rounded-pill bg-success bg-opacity-10 text-success small">
-                <span class="pulse-dot me-2"></span> Let's Connect! I'm currently available for new projects and collaborations.
+                Feel free to reach out—I'm always open to discussing new ideas and possibilities.</p>
+              <div
+                class="status-badge mb-4 d-inline-flex align-items-center px-3 py-1 rounded-pill bg-success bg-opacity-10 text-success small">
+                <span class="pulse-dot me-2"></span> Let's Connect! I'm currently available for new projects and
+                collaborations.
               </div>
 
               <form class="mt-4">
@@ -168,10 +238,12 @@
                   </div>
                   <div class="col-12">
                     <label class="form-label extra-small fw-bold text-muted uppercase">Message</label>
-                    <textarea class="form-control custom-input" rows="4" placeholder="Tell me about your project..."></textarea>
+                    <textarea class="form-control custom-input" rows="4"
+                      placeholder="Tell me about your project..."></textarea>
                   </div>
                   <div class="col-12 mt-4">
-                    <button type="submit" class="btn btn-dark w-100 py-3 rounded-3 tracking-wide text-uppercase font-weight-bold btn-submit">
+                    <button type="submit"
+                      class="btn btn-dark w-100 py-3 rounded-3 tracking-wide text-uppercase font-weight-bold btn-submit">
                       Send Message
                     </button>
                   </div>
@@ -188,4 +260,5 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>

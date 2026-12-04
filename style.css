@@ -152,6 +152,55 @@ h1, h2, h3, h4, .nav-link {
     display: flex;
 }
 
+.tab-pane.active {
+    background: rgba(108, 107, 116, 0);
+    border: 1px solid rgba(232, 232, 232, 0.9);
+    border-radius: var(--border-radius-lg);
+    box-shadow: 0 14px 32px rgba(17, 24, 39, 0.07);
+    padding: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.skill-card,
+.project-card,
+.academic-card {
+    background: rgba(255, 255, 255, 0.88);
+    border-radius: var(--border-radius-sm);
+    border: 1px solid rgba(79, 70, 229, 0.08);
+    transition: all 0.3s ease;
+}
+
+.skill-card,
+.project-card,
+.academic-card {
+    height: 100%;
+}
+
+.project-card:hover,
+.academic-card:hover {
+    border-color: rgba(79, 70, 229, 0.18);
+    box-shadow: 0 12px 24px rgba(79, 70, 229, 0.08);
+    transform: translateY(-4px);
+}
+
+.project-card .project-preview,
+.academic-card .project-preview {
+    overflow: hidden;
+    background: rgba(195, 198, 212, 0.82);
+}
+
+.academic-card img[src*="academics"],
+.project-card img[src*="project"] {
+    width: 100%;
+}
+
+.project-card,
+.academic-card {
+    overflow: hidden;
+}
+
+.tab-pane .row.g-4 > [class*="col-"] {
+    display: flex;
+}
 
 .project-preview {
     height: 160px;
